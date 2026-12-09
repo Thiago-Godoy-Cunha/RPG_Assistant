@@ -337,6 +337,31 @@
         "Pontaria"
       ],
       "QtdOptionalExpertises": 4
+    },
+    {
+      "nome": "Paladino",
+      "InitialHp": 20,
+      "HpPerLevel": 5,
+      "ManaPerLevel": 3,
+      "ObrigatoryExpertises": [
+        "Luta",
+        "Vontade"
+      ],
+      "OptionalExpertises": [
+        "Adestramento",
+        "Atletismo",
+        "Cavalgar",
+        "Cura",
+        "Diplomacia",
+        "Fortitude",
+        "Guerra",
+        "Iniciativa",
+        "Intuicao",
+        "Nobreza",
+        "Percepcao",
+        "Religiao"
+      ],
+      "QtdOptionalExpertises": 2
     }
   ]
 }
