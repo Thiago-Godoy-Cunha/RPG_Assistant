@@ -9,11 +9,8 @@ public static class CharacterCreationFlow {
         string name = NamePrompt.GetName();
 
         ClassType selectedClass = EnumPrompt.Choose<ClassType>("Qual é a sua classe?");
-
         RaceType selectedRace = EnumPrompt.Choose<RaceType>("Qual sua raça?");
-
-        OriginType selectedOrigin = EnumPrompt.Choose<OriginType>(
-            "Qual é a sua origem?", StringExtensions.SplitPascalCase);
+        OriginType selectedOrigin = EnumPrompt.Choose<OriginType>("Qual é a sua origem?", StringExtensions.SplitPascalCase);
 
         var attributes = AttributePrompt.GetAttributes();
 
@@ -23,11 +20,6 @@ public static class CharacterCreationFlow {
         ExpertiseTrainingFlow.TrainOptionalExpertises(character);
 
         ShowSummary(character);
-        character.GainLevel(ClassType.Druida);
-        character.GainLevel(ClassType.Cacador);
-        foreach(Class classes in character.Class) {
-            Console.WriteLine($"{classes.Name}: {classes.Level}");
-        }
     }
 
     private static void ShowSummary(Character character) {

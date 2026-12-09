@@ -82,7 +82,7 @@ public static class AttributePrompt {
             Console.WriteLine("Vamos reiniciar o preenchimento dos atributos...\n");
 
             Thread.Sleep(3500);
-            PrintAttributeCostTable();
+            return GetAttributes();
         }
     }
 }
