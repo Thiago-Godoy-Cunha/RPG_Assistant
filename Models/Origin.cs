@@ -8,7 +8,7 @@ public class Origin {
     private OriginType _name;
     private string _description;
     private string[] _items;
-    private string[] _benefits;
+    private Dictionary<string, List<string>> _benefits;
 
     public Origin(OriginType name) {
         var raw = OriginDataLoader.GetRaw(name);
@@ -26,12 +26,13 @@ public class Origin {
         }
         _items = itemsList.ToArray();
 
-        var benefitsList = new List<string>();
-        string beneficiosString = (raw.GetProperty("beneficios").GetString() ?? string.Empty).Replace(';', ',');
-        foreach (string beneficio in beneficiosString.Split(',')) {
-            benefitsList.Add(beneficio.Trim());
-        }
-        _benefits = benefitsList.ToArray();
+        var benefitsList = raw.GetProperty("beneficios").EnumerateArray()
+            .Where(b => b.GetProperty("tipo").GetString() == "lista")
+            .ToList();
+        _benefits = new() {
+            ["pericias"] = benefitsList.SelectMany(b => b.GetProperty("pericias").Deserialize<List<string>>()!).ToList(),
+            ["poderes"] = benefitsList.SelectMany(b => b.GetProperty("poderes").Deserialize<List<string>>()!).ToList()
+        };
     }
 
     public OriginType Name {
@@ -43,7 +44,13 @@ public class Origin {
     public string[] Items {
         get => _items;
     }
-    public string[] Benefits {
+    public Dictionary<string, List<string>> Benefits {
         get => _benefits;
+    }
+    public List<string> Expertises {
+        get => _benefits["pericias"];
+    }
+    public List<string> Powers {
+        get => _benefits["poderes"];
     }
 }
