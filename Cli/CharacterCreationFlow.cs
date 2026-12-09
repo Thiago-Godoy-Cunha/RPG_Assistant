@@ -16,8 +16,11 @@ public static class CharacterCreationFlow {
 
         Character character = new Character(name, selectedClass, selectedOrigin, selectedRace, attributes);
 
+        
         ExpertiseTrainingFlow.TrainObrigatoryExpertises(character);
         ExpertiseTrainingFlow.TrainOptionalExpertises(character);
+        BenefitsChoiceFlow.TrainOriginBenefits(character);
+        
 
         ShowSummary(character);
     }
@@ -32,6 +35,10 @@ public static class CharacterCreationFlow {
 
         Console.WriteLine("\nPerícias treinadas:");
         foreach (var exp in character.TrainedExpertises)
+            Console.WriteLine($"{exp}");
+
+        Console.WriteLine("\nPoderes aprendidos:");
+        foreach (var exp in character.ChosenPowers)
             Console.WriteLine($"{exp}");
     }
 

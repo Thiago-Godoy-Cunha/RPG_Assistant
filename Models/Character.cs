@@ -11,11 +11,11 @@ public class Character {
     private Armor? _armor;
     private Shield? _shield;
     private Dictionary<AttributeType, sbyte> _attributes = new();
-    private List<ExpertiseType> _trainedExpertises = new();
+    private readonly List<ExpertiseType> _trainedExpertises = new();
     private readonly List<Class> _class = new();
     private readonly Origin _origin;
     private readonly Race _race;
-    private readonly List<Power> _chosenPowers = new();
+    private readonly List<PowerType> _chosenPowers = new();
     private readonly List<Spell> _learnedSpells = new(); 
     public string Name => _name;
     public byte TotalLevel {
@@ -95,6 +95,7 @@ public class Character {
 
     public List<ExpertiseType> TrainedExpertises => _trainedExpertises;
     public Dictionary<AttributeType, sbyte> Attributes  => _attributes;
+    public List<PowerType> ChosenPowers => _chosenPowers;
 
     public Origin Origin => _origin;
 
@@ -143,6 +144,7 @@ public class Character {
         else
             _class.Add(new Class(classType));
     }
+
     //public bool CanLearnPower(Power power) {
     //    if (TotalLevel < power.RequiredCharLevel) return false;
 
@@ -156,15 +158,15 @@ public class Character {
     //    }
     //    return true;
     //}
-    //public void LearnPower(Power power) {
-    //    if (_chosenPowers.Contains(power))
-    //        return;
+    public void LearnPower(PowerType type) {
+       if (_chosenPowers.Contains(type))
+           return;
 
     //    if (!CanLearnPower(power))
     //        throw new InvalidOperationException($"O personagem não cumpre os requisitos para aprender o poder: {power.Name}.");
 
-    //    _chosenPowers.Add(power);
-    //}
+       _chosenPowers.Add(type);
+    }
 
     public void SetAttributes(Dictionary<AttributeType, sbyte> attributes) => _attributes = attributes;
 }

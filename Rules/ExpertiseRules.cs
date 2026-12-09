@@ -33,5 +33,5 @@ public static class ExpertiseRules {
         return attributeValue + levelBonus + trainingBonus;
     }
     public static List<ExpertiseType> GetOptionalExpertiseOptions(List<string> optionalRaw) =>
-        optionalRaw.Select(Enum.Parse<ExpertiseType>).ToList();
+        optionalRaw.Select(StringExtensions.ToEnum<ExpertiseType>).ToList();
 }

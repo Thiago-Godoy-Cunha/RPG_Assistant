@@ -7,3 +7,9 @@ public record ClassPower(
     string Description,         
     string Requirements         
 );
+public record Power(
+    PowerType Id,          
+    string Name,                
+    string Description,         
+    string Requirements         
+);

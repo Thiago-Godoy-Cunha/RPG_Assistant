@@ -1,5 +1,4 @@
 namespace RPG_Assistant.Enums;
-
 public enum PowerType {
     // Poderes de Combate
     AcuidadeComArma,
