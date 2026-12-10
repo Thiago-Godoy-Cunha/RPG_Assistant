@@ -1,6 +1,7 @@
 ﻿using System.Text.Json;
 using RPG_Assistant.Config;
 using RPG_Assistant.Enums;
+using RPG_Assistant.Extensions;
 
 namespace RPG_Assistant.Loading;
 
@@ -15,21 +16,17 @@ public static class ItemDataLoader {
 
         var result = new Dictionary<string, (ItemType, JsonElement)>(StringComparer.OrdinalIgnoreCase);
 
-        foreach (JsonElement categoryWrapper in doc.RootElement.GetProperty("itens").EnumerateArray()) {
-            foreach (JsonProperty category in categoryWrapper.EnumerateObject()) {
-                foreach (JsonElement item in category.Value.EnumerateArray()) {
-                    string name = item.GetProperty("nome").GetString()
-                        ?? throw new InvalidDataException("Item sem 'nome' no JSON.");
+        foreach (JsonElement item in doc.RootElement.GetProperty("itens").EnumerateArray()) {
+            string name = item.GetProperty("nome").GetString()
+                ?? throw new InvalidDataException("Item sem 'nome' no JSON.");
 
-                    string typeRaw = item.GetProperty("tipo").GetString()
-                        ?? throw new InvalidDataException($"Item '{name}' sem 'tipo' no JSON.");
+            string typeRaw = item.GetProperty("tipo").GetString()
+                ?? throw new InvalidDataException($"Item '{name}' sem 'tipo' no JSON.");
 
-                    if (!Enum.TryParse(typeRaw, ignoreCase: true, out ItemType type))
-                        throw new InvalidDataException($"Tipo de item desconhecido: '{typeRaw}' (item '{name}').");
+            if (!Enum.TryParse(typeRaw, ignoreCase: true, out ItemType type))
+                throw new InvalidDataException($"Tipo de item desconhecido: '{typeRaw}' (item '{name}').");
 
-                    result[name] = (type, item.Clone());
-                }
-            }
+            result[name] = (type, item.Clone());
         }
 
         _cache = result;
@@ -40,5 +37,14 @@ public static class ItemDataLoader {
         if (!Data().TryGetValue(name, out var entry))
             throw new KeyNotFoundException($"Item '{name}' não encontrado.");
         return entry;
+    }
+    public static Dictionary<ProficiencyType,List<string>> GetNamesByProficiency(ProficiencyType proficiency) {
+        return new Dictionary<ProficiencyType, List<string>> {
+            [proficiency] = Data()
+            .Where(item => item.Value.Raw.TryGetProperty("proficiencia", out JsonElement p)
+                && proficiency == p.GetString()!.ToEnum<ProficiencyType>())
+            .Select(item => item.Key)
+            .ToList()
+        };
     }
 }

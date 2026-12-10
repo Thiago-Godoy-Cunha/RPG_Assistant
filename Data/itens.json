@@ -1,61 +1,1028 @@
-﻿{
-  "itens": [
-    {
-      "armas": [
-        {
-          "nome": "Arco Curto",
-          "tipo": "Arma",
-          "descricao": "Uma arma antiga e comum, este arco é usado primariamente como ferramenta de caça, embora seja usado como arma de guerra por milícias, bandidos e exércitos menos equipados. Pode ser usado montado.",
-          "preco": 30,
-          "dano": [ 1, 6 ],
-          "margem de ameaca": 20,
-          "multiplicador de critico": 3,
-          "alcance": "Medio",
-          "tipo de dano": "Perfuracao",
-          "espacos": 2
-        }
-      ],
-      "municoes": [
-        {
-          "nome": "Flecha",
-          "tipo": "Municao",
-          "descricao": "Munição para arcos.",
-          "preco": 1,
-          "quantidade": 20,
-          "espacos": 1
-        }
-      ],
-      "armaduras": [
-        {
-          "nome": "Armadura Acolchoada",
-          "tipo": "Armadura",
-          "descricao": "Uma túnica almofadada feita em linho ou lã. É a armadura mais leve, mas protege todo o corpo, fornecendo +2 em Fortitude.",
-          "preco": 5,
-          "defesa bonus": 1,
-          "penalidade": 0,
-          "espacos": 2
-        }
-      ],
-      "escudos": [
-        {
-          "nome": "Escudo Leve",
-          "tipo": "Escudo",
-          "descricao": "Tipicamente feito de madeira, este escudo é amarrado no antebraço, deixando a mão livre. Você pode carregar um objeto na mão que empunha o escudo, mas não manusear uma arma.",
-          "preco": 5,
-          "defesa bonus": 1,
-          "penalidade": -1,
-          "espacos": 1
-        },
-        {
-          "nome": "Escudo Pesado",
-          "tipo": "Escudo",
-          "descricao": "Normalmente feito de aço, este escudo é preso ao antebraço e também deve ser empunhado com firmeza, impedindo o usuário de usar aquela mão.",
-          "preco": 15,
-          "defesa bonus": 2,
-          "penalidade": -2,
-          "espacos": 2
-        }
-      ]
-    }
-  ]
-}
+﻿[
+  {
+    "nome": "Adaga",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "Leve",
+    "descricao": "Esta faca afiada é usada por muitos habitantes adultos do Reinado, embora seja favorita de ladrões e assassinos, por ser facilmente escondida (fornece +5 em testes de Ladinagem para ocultá-la). Quando ataca com uma adaga, você pode usar sua Destreza em vez de Força nos testes de ataque. Uma adaga pode ser arremessada.",
+    "preco": 2,
+    "dano": [
+      1,
+      4
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Curto",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Espada Curta",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "Leve",
+    "descricao": "O tipo mais comum de espada, usada por guardas ou como arma secundária de guerreiros mais capazes. Mede entre 40 e 50cm.",
+    "preco": 10,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Foice",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "Leve",
+    "descricao": "Originalmente um instrumento agrícola, consiste de uma lâmina curva presa a um cabo de madeira. Uma arma tradicional de druidas.",
+    "preco": 4,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Clava",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Um pedaço de madeira empunhado como arma, geralmente usado por bárbaros ou criaturas brutais — ou como arma improvisada, como um galho de árvore ou pedaço de mobília. Sendo fácil de conseguir, seu preço é zero.",
+    "preco": 0,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Lança",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Qualquer arma feita com uma haste de madeira e uma ponta afiada, natural ou metálica. Por sua facilidade de fabricação, é muito comum entre orcs, kobolds, trogloditas e outras raças menos civilizadas. Uma lança pode ser arremessada.",
+    "preco": 2,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Curto",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Maça",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Bastão com um peso cheio de protuberâncias na ponta, a maça é usada por clérigos que fazem votos de não derramar sangue. De fato, um golpe de maça nem sempre derrama sangue, mas esmaga ossos.",
+    "preco": 12,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Bordão",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Um cajado apreciado por viajantes e camponeses por sua praticidade e fácil acesso (seu preço é zero). O bordão é uma arma dupla.",
+    "preco": 0,
+    "dano": [
+      1,
+      6,
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Dupla"
+    ]
+  },
+  {
+    "nome": "Pique",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Essencialmente uma lança muito longa. O pique é uma arma alongada.",
+    "preco": 2,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Alongada"
+    ]
+  },
+  {
+    "nome": "Tacape",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Versão maior e/ou com pregos de uma clava. Usado por bárbaros e humanoides bestiais, não é uma arma elegante, mas faz o serviço.",
+    "preco": 0,
+    "dano": [
+      1,
+      10
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Azagaia",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "Arremesso",
+    "empunhadura": "UmaMao",
+    "descricao": "Uma lança leve e flexível, própria para arremesso. Pode ser usada como arma corpo a corpo, mas você sofre uma penalidade de –5 no teste de ataque.",
+    "preco": 1,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Besta Leve",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "Disparo",
+    "empunhadura": "UmaMao",
+    "descricao": "Um arco montado sobre uma coronha de madeira com um gatilho, a besta leve é uma arma que dispara virotes com grande potência. Recarregar uma besta leve é uma ação de movimento.",
+    "preco": 35,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Funda",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "Disparo",
+    "empunhadura": "UmaMao",
+    "descricao": "Uma simples tira de couro usada para arremessar pedras polidas. Na falta de munição adequada, pode disparar pedras comuns, mas o dano é reduzido em um passo. Recarregar uma funda é uma ação de movimento. Ao contrário de outras armas de disparo, você aplica sua Força a rolagens de dano com uma funda.",
+    "preco": 0,
+    "dano": [
+      1,
+      4
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Arco Curto",
+    "tipo": "Arma",
+    "proficiencia": "Simples",
+    "proposito": "Disparo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma arma antiga e comum, este arco é usado primariamente como ferramenta de caça, embora seja usado como arma de guerra por milícias, bandidos e exércitos menos equipados. Pode ser usado montado.",
+    "preco": 30,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Machadinha",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "Leve",
+    "descricao": "Ferramenta útil para cortar madeira e também inimigos. Uma machadinha pode ser arremessada.",
+    "preco": 6,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Curto",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Cimitarra",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Espada com a lâmina curva e muito afiada. A cimitarra é uma arma ágil.",
+    "preco": 15,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 18,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Agil"
+    ]
+  },
+  {
+    "nome": "Espada Longa",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Arma típica de soldados e guerreiros, esta espada de dois gumes tem lâmina reta medindo entre 80cm e 1m.",
+    "preco": 15,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Florete",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "A lâmina leve e fina desta espada torna a arma muito precisa. O florete é uma arma ágil.",
+    "preco": 20,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 18,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Agil"
+    ]
+  },
+  {
+    "nome": "Machado de Batalha",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Adaptado do machado de lenhador, este não é um instrumento para corte de árvores, mas sim uma arma capaz de causar ferimentos terríveis.",
+    "preco": 10,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Mangual",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Uma haste metálica ligada a uma corrente com uma esfera de aço na ponta, que pode se enroscar na arma do adversário. O mangual é uma arma versátil, fornecendo +2 em testes para desarmar.",
+    "preco": 8,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Versatil"
+    ]
+  },
+  {
+    "nome": "Martelo de Guerra",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Outra ferramenta adaptada para combate, esta é a arma favorita de quase todos os anões que não usam machados.",
+    "preco": 12,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Picareta",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Usada por mineradores, esta ferramenta quebra pedras com facilidade. Imagine o que pode fazer com carne e osso!",
+    "preco": 8,
+    "dano": [
+      1,
+      6
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 4,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Tridente",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Uma lança com três pontas, favorita de povos marinhos e gladiadores e própria para prender as pernas do oponente. O tridente é uma arma versátil, fornecendo +2 em testes para derrubar. Um tridente pode ser arremessado.",
+    "preco": 15,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Curto",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Versatil"
+    ]
+  },
+  {
+    "nome": "Alabarda",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma haste de madeira com 2m de comprimento e uma lâmina de machado na ponta. A alabarda é uma arma alongada.",
+    "preco": 10,
+    "dano": [
+      1,
+      10
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte",
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Alongada"
+    ]
+  },
+  {
+    "nome": "Alfange",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma versão maior da cimitarra, esta espada de lâmina larga e curva é bastante usada por guerreiros do Deserto da Perdição.",
+    "preco": 75,
+    "dano": [
+      2,
+      4
+    ],
+    "margem de ameaca": 18,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Gadanho",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Outra ferramenta agrícola, o gadanho é uma versão maior da foice, para uso com as duas mãos. Foi criada para ceifar cereais, mas também pode ceifar vidas.",
+    "preco": 18,
+    "dano": [
+      2,
+      4
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 4,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Lança Montada",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "A lança montada é uma arma alongada. Se você estiver montado, pode usá-la com apenas uma mão. Além disso, quando usada numa investida montada, causa +2d8 pontos de dano (note que dados extras não são multiplicados em caso de acerto crítico).",
+    "preco": 10,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Alongada"
+    ]
+  },
+  {
+    "nome": "Machado de Guerra",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Este imenso machado de lâmina dupla é uma arma extremamente perigosa.",
+    "preco": 20,
+    "dano": [
+      1,
+      12
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Marreta",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma haste de madeira resistente com uma pesada cabeça de metal ou pedra.",
+    "preco": 20,
+    "dano": [
+      3,
+      4
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Impacto"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Montante",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Enorme e pesada, esta espada de 1,5m de comprimento é uma arma poderosa.",
+    "preco": 50,
+    "dano": [
+      2,
+      6
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Arco Longo",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "Disparo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Este arco reforçado tem a altura de uma pessoa. Ao contrário da versão curta, é primariamente uma arma de guerra. Por ter uma puxada pesada, permite que você aplique sua Força às rolagens de dano (ao contrário de outras armas de disparo). Porém, um arco longo não pode ser usado se você estiver montado.",
+    "preco": 100,
+    "dano": [
+      1,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Besta Pesada",
+    "tipo": "Arma",
+    "proficiencia": "Marcial",
+    "proposito": "Disparo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Versão maior e mais potente da besta leve. Recarregar uma besta pesada é uma ação padrão.",
+    "preco": 50,
+    "dano": [
+      1,
+      12
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Chicote",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Esta arma pode ser usada para atacar inimigos a até 4,5m e pode se enroscar nas mãos, pernas ou armas de seus adversários. O chicote é uma arma ágil e versátil, fornecendo +2 em testes para derrubar ou desarmar.",
+    "preco": 2,
+    "dano": [
+      1,
+      3
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Agil",
+      "Versatil"
+    ]
+  },
+  {
+    "nome": "Espada Bastarda",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "Maior e mais pesada que a espada longa, esta arma é tradicionalmente usada pelos cavaleiros de Bielefeld. A espada bastarda é uma arma adaptável. É muito grande para ser usada com uma só mão sem treinamento especial; por isso é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos.",
+    "preco": 35,
+    "dano": [
+      1,
+      10,
+      1,
+      12
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Adaptavel"
+    ]
+  },
+  {
+    "nome": "Katana",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "A espada tradicional do samurai tem lâmina levemente curva e apenas um gume. A katana é uma arma adaptável e ágil. É muito grande para ser empunhada com uma só mão sem treinamento especial; por isso, é uma arma exótica. Ela pode ser usada como uma arma marcial de duas mãos.",
+    "preco": 100,
+    "dano": [
+      1,
+      8,
+      1,
+      10
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": [
+      "Adaptavel",
+      "Agil"
+    ]
+  },
+  {
+    "nome": "Machado Anão",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "UmaMao",
+    "descricao": "A arma preferida de onze entre dez guerreiros anões. Um machado anão é muito grande para ser usado com uma só mão sem treinamento especial; por isso é uma arma exótica. Ele pode ser usado como uma arma marcial de duas mãos.",
+    "preco": 30,
+    "dano": [
+      1,
+      10
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Corrente de Espinhos",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Esta arma pode ser usada para atacar inimigos a até 4,5m e pode se enroscar nas mãos, pernas ou armas de seus adversários. A corrente de espinhos é uma arma ágil, dupla e versátil, fornecendo +2 em testes para derrubar ou desarmar.",
+    "preco": 25,
+    "dano": [
+      2,
+      4,
+      2,
+      4
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 2,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Agil",
+      "Dupla",
+      "Versatil"
+    ]
+  },
+  {
+    "nome": "Machado Táurico",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "CorpoACorpo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma haste comprida com uma lâmina extremamente grossa na ponta, esta é uma arma ancestral dos minotauros. Um machado táurico é uma arma desbalanceada. Além disso, é muito grande para ser usado sem treinamento especial; por isso, é uma arma exótica.",
+    "preco": 50,
+    "dano": [
+      2,
+      8
+    ],
+    "margem de ameaca": 20,
+    "multiplicador de critico": 3,
+    "alcance": "Nenhum",
+    "tipo de dano": [
+      "Corte"
+    ],
+    "espacos": 2,
+    "habilidade": [
+      "Desbalanceada"
+    ]
+  },
+  {
+    "nome": "Rede",
+    "tipo": "Arma",
+    "proficiencia": "Exotica",
+    "proposito": "Arremesso",
+    "empunhadura": "UmaMao",
+    "descricao": "A rede tem pequenos dentes em sua trama e uma corda para controlar os inimigos presos. Se você acertar um ataque com a rede, não causa dano. Em vez disso, a vítima fica enredada (deslocamento reduzido à metade, não pode correr nem fazer investidas e sofre –2 na Defesa e em testes de ataque). Enquanto você estiver segurando a corda, sempre que a vítima se mover você pode fazer um teste de Força oposto contra ela como uma reação. Se você vencer, a vítima só pode se mover até o limite da corda (alcance curto). A vítima pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20). A rede tem 5 pontos de vida e, se rasgar, qualquer criatura enredada se solta automaticamente. A rede só pode ser usada contra criaturas no máximo uma categoria de tamanho maior que você.",
+    "preco": 20,
+    "dano": [],
+    "margem de ameaca": null,
+    "multiplicador de critico": null,
+    "alcance": "Curto",
+    "tipo de dano": null,
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Pistola",
+    "tipo": "Arma",
+    "proficiencia": "DeFogo",
+    "proposito": "Disparo",
+    "empunhadura": "Leve",
+    "descricao": "A arma de fogo mais comum. Recarregar uma pistola é uma ação padrão.",
+    "preco": 250,
+    "dano": [
+      2,
+      6
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 3,
+    "alcance": "Curto",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 1,
+    "habilidade": null
+  },
+  {
+    "nome": "Mosquete",
+    "tipo": "Arma",
+    "proficiencia": "DeFogo",
+    "proposito": "Disparo",
+    "empunhadura": "DuasMaos",
+    "descricao": "Uma arma de fogo de uso difícil, mas com poder devastador. Recarregar um mosquete é uma ação padrão.",
+    "preco": 500,
+    "dano": [
+      2,
+      8
+    ],
+    "margem de ameaca": 19,
+    "multiplicador de critico": 3,
+    "alcance": "Medio",
+    "tipo de dano": [
+      "Perfuracao"
+    ],
+    "espacos": 2,
+    "habilidade": null
+  },
+  {
+    "nome": "Bala",
+    "tipo": "Municao",
+    "descricao": "Uma bolsa com 20 balas (pequenas esferas de chumbo) e pólvora. Recarregar uma pistola ou um mosquete é uma ação padrão.",
+    "preco": 20,
+    "quantidade": 20,
+    "espacos": 1
+  },
+  {
+    "nome": "Flecha",
+    "tipo": "Municao",
+    "descricao": "Uma aljava com 20 flechas, hastes de madeira com ponta metálica e penas para estabilizar o voo. Recarregar um arco com uma flecha é uma ação livre.",
+    "preco": 1,
+    "quantidade": 20,
+    "espacos": 1
+  },
+  {
+    "nome": "Pedra",
+    "tipo": "Municao",
+    "descricao": "Um saco de couro com 20 pedras polidas. Recarregar uma funda com uma pedra de qualquer tipo é uma ação de movimento.",
+    "preco": 0.5,
+    "quantidade": 20,
+    "espacos": 1
+  },
+  {
+    "nome": "Virote",
+    "tipo": "Municao",
+    "descricao": "Uma aljava com 20 setas de madeira. Recarregar uma besta leve é uma ação de movimento; já recarregar uma besta pesada é uma ação padrão.",
+    "preco": 2,
+    "quantidade": 20,
+    "espacos": 1
+  },
+  {
+    "nome": "Armadura Acolchoada",
+    "tipo": "Armadura",
+    "proficiencia": "Leve",
+    "descricao": "Uma túnica almofadada feita em linho ou lã. É a armadura mais leve, mas protege todo o corpo, fornecendo +2 em Fortitude.",
+    "preco": 5,
+    "defesa bonus": 1,
+    "penalidade": 0,
+    "espacos": 2
+  },
+  {
+    "nome": "Armadura de Couro",
+    "tipo": "Armadura",
+    "proficiencia": "Leve",
+    "descricao": "O peitoral desta armadura é feito de couro curtido em óleo fervente, para ficar mais rígido, enquanto as demais partes são feitas de couro flexível.",
+    "preco": 20,
+    "defesa bonus": 2,
+    "penalidade": 0,
+    "espacos": 2
+  },
+  {
+    "nome": "Couro Batido",
+    "tipo": "Armadura",
+    "proficiencia": "Leve",
+    "descricao": "Versão mais pesada da armadura de couro, reforçada com rebites de metal.",
+    "preco": 35,
+    "defesa bonus": 3,
+    "penalidade": -1,
+    "espacos": 2
+  },
+  {
+    "nome": "Gibão de Peles",
+    "tipo": "Armadura",
+    "proficiencia": "Leve",
+    "descricao": "Usada principalmente por bárbaros e selvagens, esta armadura é formada por várias camadas de peles e couro de animais.",
+    "preco": 25,
+    "defesa bonus": 4,
+    "penalidade": -3,
+    "espacos": 2
+  },
+  {
+    "nome": "Couraça",
+    "tipo": "Armadura",
+    "proficiencia": "Leve",
+    "descricao": "A mais robusta das armaduras leves, formada por uma placa metálica que protege o peito e as costas, presa sobre um casaco de couro.",
+    "preco": 500,
+    "defesa bonus": 5,
+    "penalidade": -4,
+    "espacos": 2
+  },
+  {
+    "nome": "Brunea",
+    "tipo": "Armadura",
+    "proficiencia": "Pesada",
+    "descricao": "Colete de couro coberto com plaquetas de metal sobrepostas, como escamas de um peixe. Por ser barata de produzir, é a armadura mais utilizada no Reinado por soldados de infantaria e guardas de castelo.",
+    "preco": 50,
+    "defesa bonus": 5,
+    "penalidade": -2,
+    "espacos": 5
+  },
+  {
+    "nome": "Cota de Malha",
+    "tipo": "Armadura",
+    "proficiencia": "Pesada",
+    "descricao": "Longa veste de anéis metálicos interligados, formando uma malha flexível e resistente, que vai até os joelhos.",
+    "preco": 150,
+    "defesa bonus": 6,
+    "penalidade": -2,
+    "espacos": 5
+  },
+  {
+    "nome": "Loriga Segmentada",
+    "tipo": "Armadura",
+    "proficiencia": "Pesada",
+    "descricao": "Composta por tiras horizontais de metal, esta armadura pesada é muito utilizada por legionários do Império de Tauron.",
+    "preco": 250,
+    "defesa bonus": 7,
+    "penalidade": -3,
+    "espacos": 5
+  },
+  {
+    "nome": "Meia Armadura",
+    "tipo": "Armadura",
+    "proficiencia": "Pesada",
+    "descricao": "Uma cota de malha reforçada com placas de metal.",
+    "preco": 600,
+    "defesa bonus": 8,
+    "penalidade": -4,
+    "espacos": 5
+  },
+  {
+    "nome": "Armadura Completa",
+    "tipo": "Armadura",
+    "proficiencia": "Pesada",
+    "descricao": "A mais forte e pesada das armaduras, formada por placas de metal forjadas e encaixadas de modo a cobrir o corpo inteiro. Inclui uma túnica acolchoada para ser usada sob as placas. Correias e fivelas distribuem o peso da armadura pelo corpo inteiro. Esta armadura precisa ser feita sob medida para cada usuário; um ferreiro cobra T$ 200 para adaptar uma armadura completa a um novo usuário.",
+    "preco": 3000,
+    "defesa bonus": 10,
+    "penalidade": -5,
+    "espacos": 5
+  },
+  {
+    "nome": "Escudo Leve",
+    "tipo": "Escudo",
+    "proficiencia": "Escudo",
+    "descricao": "Tipicamente feito de madeira, este escudo é amarrado no antebraço, deixando a mão livre. Você pode carregar um objeto na mão que empunha o escudo, mas não manusear uma arma.",
+    "preco": 5,
+    "defesa bonus": 1,
+    "penalidade": -1,
+    "espacos": 1
+  },
+  {
+    "nome": "Escudo Pesado",
+    "tipo": "Escudo",
+    "proficiencia": "Escudo",
+    "descricao": "Normalmente feito de aço, este escudo é preso ao antebraço e também deve ser empunhado com firmeza, impedindo o usuário de usar aquela mão.",
+    "preco": 15,
+    "defesa bonus": 2,
+    "penalidade": -2,
+    "espacos": 2
+  }
+]

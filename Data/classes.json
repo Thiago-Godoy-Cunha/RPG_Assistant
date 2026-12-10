@@ -22,7 +22,8 @@
         "Oficio",
         "Percepcao"
       ],
-      "QtdOptionalExpertises": 2
+      "QtdOptionalExpertises": 2,
+      "Proficiency": null
     },
     {
       "nome": "Barbaro",
@@ -45,7 +46,11 @@
         "Sobrevivencia",
         "Vontade"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": [
+        "Marcial",
+        "Escudo"
+      ]
     },
     {
       "nome": "Bardo",
@@ -75,7 +80,10 @@
         "Pontaria",
         "Vontade"
       ],
-      "QtdOptionalExpertises": 6
+      "QtdOptionalExpertises": 6,
+      "Proficiency": [
+        "Marcial"
+      ]
     },
     {
       "nome": "Bucaneiro",
@@ -102,7 +110,10 @@
         "Pilotagem",
         "Pontaria"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": [
+        "Marcial"
+      ]
     },
     {
       "nome": "Cacador",
@@ -128,7 +139,11 @@
         "Pontaria",
         "Reflexos"
       ],
-      "QtdOptionalExpertises": 6
+      "QtdOptionalExpertises": 6,
+      "Proficiency": [
+        "Marcial",
+        "Escudo"
+      ]
     },
     {
       "nome": "Cavaleiro",
@@ -151,7 +166,12 @@
         "Percepcao",
         "Vontade"
       ],
-      "QtdOptionalExpertises": 2
+      "QtdOptionalExpertises": 2,
+      "Proficiency": [
+        "Marcial",
+        "Pesada",
+        "Escudo"
+      ]
     },
     {
       "nome": "Clerigo",
@@ -175,7 +195,11 @@
         "Oficio",
         "Percepcao"
       ],
-      "QtdOptionalExpertises": 2
+      "QtdOptionalExpertises": 2,
+      "Proficiency": [
+        "Pesada",
+        "Escudo"
+      ]
     },
     {
       "nome": "Druida",
@@ -201,7 +225,10 @@
         "Percepcao",
         "Religiao"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": [
+        "Escudo"
+      ]
     },
     {
       "nome": "Guerreiro",
@@ -225,7 +252,12 @@
         "Pontaria",
         "Reflexos"
       ],
-      "QtdOptionalExpertises": 2
+      "QtdOptionalExpertises": 2,
+      "Proficiency": [
+        "Marcial",
+        "Pesada",
+        "Escudo"
+      ]
     },
     {
       "nome": "Inventor",
@@ -250,7 +282,8 @@
         "Percepcao",
         "Pontaria"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": null
     },
     {
       "nome": "Ladino",
@@ -281,7 +314,8 @@
         "Pilotagem",
         "Pontaria"
       ],
-      "QtdOptionalExpertises": 8
+      "QtdOptionalExpertises": 8,
+      "Proficiency": null
     },
     {
       "nome": "Lutador",
@@ -305,7 +339,8 @@
         "Pontaria",
         "Reflexos"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": null
     },
     {
       "nome": "Nobre",
@@ -336,7 +371,12 @@
         "Percepcao",
         "Pontaria"
       ],
-      "QtdOptionalExpertises": 4
+      "QtdOptionalExpertises": 4,
+      "Proficiency": [
+        "Marcial",
+        "Pesada",
+        "Escudo"
+      ]
     },
     {
       "nome": "Paladino",
@@ -361,7 +401,12 @@
         "Percepcao",
         "Religiao"
       ],
-      "QtdOptionalExpertises": 2
+      "QtdOptionalExpertises": 2,
+      "Proficiency": [
+        "Marcial",
+        "Pesada",
+        "Escudo"
+      ]
     }
   ]
 }

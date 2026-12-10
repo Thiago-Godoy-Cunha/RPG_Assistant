@@ -6,23 +6,26 @@ namespace RPG_Assistant.Cli;
 
 public static class CharacterCreationFlow {
     public static void Run() {
-        string name = NamePrompt.GetName();
+        // string name = NamePrompt.GetName();
 
-        ClassType selectedClass = EnumPrompt.Choose<ClassType>("Qual é a sua classe?");
-        RaceType selectedRace = EnumPrompt.Choose<RaceType>("Qual sua raça?");
-        OriginType selectedOrigin = EnumPrompt.Choose<OriginType>("Qual é a sua origem?", StringExtensions.SplitPascalCase);
+        // ClassType selectedClass = EnumPrompt.Choose<ClassType>("Qual é a sua classe?");
+        // RaceType selectedRace = EnumPrompt.Choose<RaceType>("Qual sua raça?");
+        // OriginType selectedOrigin = EnumPrompt.Choose<OriginType>("Qual é a sua origem?", StringExtensions.SplitPascalCase);
 
-        var attributes = AttributePrompt.GetAttributes();
+        // var attributes = AttributePrompt.GetAttributes();
 
-        Character character = new Character(name, selectedClass, selectedOrigin, selectedRace, attributes);
+        // Character character = new Character(name, selectedClass, selectedOrigin, selectedRace, attributes);
 
+        // ExpertiseTrainingFlow.TrainObrigatoryExpertises(character);
+        // ExpertiseTrainingFlow.TrainOptionalExpertises(character);
+        // BenefitsChoiceFlow.TrainOriginBenefits(character);
         
-        ExpertiseTrainingFlow.TrainObrigatoryExpertises(character);
-        ExpertiseTrainingFlow.TrainOptionalExpertises(character);
-        BenefitsChoiceFlow.TrainOriginBenefits(character);
+        // Teste inputado
+        Character character = new Character("Robson", ClassType.Cavaleiro, OriginType.Acolito, RaceType.Anao, new() {[AttributeType.Forca] = 3, [AttributeType.Destreza] = 2, [AttributeType.Constituicao] = 3, [AttributeType.Inteligencia] = 0, [AttributeType.Sabedoria] = 0, [AttributeType.Carisma] = 0});
         
+        WeaponPickingFlow.PickWeapon(character);
 
-        ShowSummary(character);
+        // ShowSummary(character);
     }
 
     private static void ShowSummary(Character character) {
