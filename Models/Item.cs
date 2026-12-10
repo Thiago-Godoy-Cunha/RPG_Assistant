@@ -20,21 +20,21 @@ public class Item {
         _price = price;
     }
 
-    public static Item Create(string name) {
-        (ItemType type, JsonElement raw) = ItemDataLoader.GetRaw(name);
+    // public static Item Create(string name) {
+    //     (ItemType type, JsonElement raw) = ItemDataLoader.GetRaw(name);
 
-        byte space = raw.GetProperty("espacos").GetByte();
-        string description = raw.GetProperty("descricao").GetString()!;
-        short price = raw.GetProperty("preco").GetInt16();
+    //     byte space = raw.GetProperty("espacos").GetByte();
+    //     string description = raw.GetProperty("descricao").GetString()!;
+    //     short price = raw.GetProperty("preco").GetInt16();
 
-        return type switch {
-            ItemType.Arma => Weapon.CreateFromRaw(name, raw, space, description, price),
-            ItemType.Armadura => Armor.CreateFromRaw(name, raw, space, description, price),
-            ItemType.Escudo => Shield.CreateFromRaw(name, raw, space, description, price),
-            ItemType.Municao => Ammo.CreateFromRaw(name, raw, space, description, price),
-            _ => new Item(name, type, space, description, price)
-        };
-    }
+    //     return type switch {
+    //         ItemType.Arma => Weapon.CreateFromRaw(name, raw, space, description, price),
+    //         ItemType.Armadura => Armor.CreateFromRaw(name, raw, space, description, price),
+    //         ItemType.Escudo => Shield.CreateFromRaw(name, raw, space, description, price),
+    //         ItemType.Municao => Ammo.CreateFromRaw(name, raw, space, description, price),
+    //         _ => new Item(name, type, space, description, price)
+    //     };
+    // }
 
     public string Name => _name;
     public ItemType Type => _type;

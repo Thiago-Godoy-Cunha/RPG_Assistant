@@ -11,10 +11,9 @@ public static class WeaponPickingFlow {
       proficiencyWeapons.AddRange(character.Class.SelectMany(c => c.Proficiency));
 
       var armasSeparadas = proficiencyWeapons
-         .Select( pw => ItemDataLoader.GetNamesByProficiency(pw)).ToList();
+         .Select( pw => ItemDataLoader.GetRaw("proficiencia", pw)).ToList();
 
-      
-
-      Console.WriteLine(string.Join("\n", armasSeparadas.Select(asep => $"{asep.Single().Key}:\n{string.Join(", ", asep.Single().Value)}")));
+      Console.WriteLine(armasSeparadas.Select(proficiencia => proficiencia.ToString()));
+      // Console.WriteLine(armasSeparadas[0][0].GetProperty("nome"));
       }
 }
